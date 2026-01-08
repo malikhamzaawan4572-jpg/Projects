@@ -1,0 +1,1 @@
+This educational app focuses on key project management concepts and performance domains. Based on selected sections of the Project Management Standard, it helps students understand core terminology and how these concepts are applied in real-world projects through interactive learning.
